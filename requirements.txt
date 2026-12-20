@@ -2,7 +2,7 @@ streamlit>=1.32.0
 google-genai>=1.0.0
 openpyxl>=3.1.5
 pandas>=2.2.0
-pillow>=10.0.0
+pillow<10
 numpy
 moviepy==1.0.3
 imageio-ffmpeg>=0.4.9
