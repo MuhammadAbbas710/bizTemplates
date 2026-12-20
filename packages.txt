@@ -1,0 +1,4 @@
+ffmpeg
+fonts-dejavu-core
+python3-dev
+build-essential
